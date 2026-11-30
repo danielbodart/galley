@@ -6,7 +6,7 @@
 [tools]
 go = "1.27.4"
 shellcheck = "0.11.0"
-cosign = "3.1.4"
+cosign = "3.1.6"
 
 # What a release is made of: the tarballs, the Go packages other modules
 # import, and, for Nix, how the flake installs a release's tarball
