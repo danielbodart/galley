@@ -190,6 +190,16 @@ $ echo $?
   `--editable` does, when it holds `---`, `+++` and `@@` headers one after
   another -- with nothing asked of the caller, and nothing changed in the
   text or what is printed.
+- **mosey's window grant.** moseygui, before a host it connects to with
+  `MoseyForwardUI ask` shows its first window, asks "blade wants to show
+  a window." under the title "Show a window?". It sends the question that
+  `galley --question --no-markup --ok-label=Allow --cancel-label=Refuse`
+  would, in `wire` itself rather than by running `galley`, on the same
+  socket and with the client's own checks of it. Allow lets that one connection
+  show windows; Refuse, or the window going with no answer, does not.
+  Where galley cannot be reached, or refuses moseygui's protocol version,
+  moseygui asks in a window of its own, so a change to `wire.Version`
+  sends mosey's question there until mosey speaks the new one.
 
 galley is installed only as `galley`, never under zenity's name: a caller
 is pointed at it, `lib.getExe galley` where it named `lib.getExe pkgs.zenity`,
