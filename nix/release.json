@@ -1,0 +1,13 @@
+{
+  "version": "0.51.38",
+  "assets": {
+    "x86_64-linux": {
+      "url": "https://github.com/danielbodart/galley/releases/download/v0.51.38/galley-linux-x86_64.tar.gz",
+      "hash": "sha256-DGkTnku48tdQHqj/bP/iUrgx7TPPIo1O3VwesblYBSc="
+    },
+    "aarch64-linux": {
+      "url": "https://github.com/danielbodart/galley/releases/download/v0.51.38/galley-linux-aarch64.tar.gz",
+      "hash": "sha256-x9jaLMeVFzAn96VWye588YJzdkeWBMugwkMWUUYSWSI="
+    }
+  }
+}
