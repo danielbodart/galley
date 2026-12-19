@@ -1,6 +1,6 @@
 # The weekly update: every dependency galley has, moved in the one window a
 # week all of danielbodart's repos share, Sunday 21:23 UTC. nix-config
-# follows at 23:23 on the same nixos-26.05.
+# follows at 23:23 on the same nixos-unstable.
 #
 # What moves: the flake's inputs (nix flake update); mise.toml's tools, each
 # to the latest patch of its pinned minor (a minor moves by hand, with go_1_NN
